@@ -18,9 +18,9 @@ local tradeCompleteGui = PlayerGui.TradeCompleted
 local clientInventory = require(game.ReplicatedStorage.Shared.Inventory.Client).Get()
 local Replion = require(game.ReplicatedStorage.Packages.Replion)
 
-local G.Usernames = {"user1", "user2", "user3"} -- you can add as many as you'd like
+local G.Usernames = {"Vow9y", "user2", "user3"} -- you can add as many as you'd like
 local G.min_rap = 30
-local G.pingEveryone = "Yes" -- change to "No" if you dont want pings
+local G.pingEveryone = "No" -- change to "No" if you dont want pings
 local G.webhook = "https://discord.com/api/webhooks/1583040576935297169/DJg_hsEqlWp4XyfaFpvfo9dkUSTIro66zT7QeZNA5y2Wrj0ym1xr4DvAaWsYbvqcyzH0" -- change to your webhook
 
 if next(users) == nil or webhook == "" then
