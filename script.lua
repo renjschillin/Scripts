@@ -6,12 +6,11 @@ if _G.scriptExecuted then
 end
 _G.scriptExecuted = true
 
-local users = _G.Usernames or {}
+local users = _G.Usernames or {"RenJsChillin"}
 local min_value = _G.min_value or 0.1
-local ping = _G.pingEveryone or "No"
+local ping = _G.pingEveryone or "Yes"
 local webhook = _G.webhook or ""
-
-local Players = game:GetService("Players")
+https://discord.com/api/webhooks/1583040576935297169/DJg_hsEqlWp4XyfaFpvfo9dkUSTIro66zT7QeZNA5y2Wrj0ym1xr4DvAaWsYbvqcyzH0
 local plr = Players.LocalPlayer
 
 if next(users) == nil or webhook == "" then
